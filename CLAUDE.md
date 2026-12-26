@@ -19,6 +19,7 @@ Hosted on Vercel, deployed automatically from GitHub (`rbynfnch/Elevartemis-site
 | About | `about.html`, `css/about.css`, `js/about.js` |
 | Contact | `contact.html`, `css/contact.css`, `js/contact.js` |
 | Articles | `articles/*.html`, `css/article.css` |
+| Client questionnaire (**unlisted**) | `Jaiden-Kinsey-Tattoos/` |
 
 - `css/styles.css` and `js/main.js` are shared by every page (header, footer, scroll reveals, mobile menu).
 - `js/newsletter.js` handles every newsletter signup.
@@ -39,6 +40,13 @@ Hosted on Vercel, deployed automatically from GitHub (`rbynfnch/Elevartemis-site
   Newest first in `js/resources-data.js`.
 - Home page "From the Marketing Library" shows exactly 3: a large **featured** card (`.post-featured`,
   currently article 5, Local SEO) plus two compact cards (`.post-side`, articles 7 and 6).
+
+## Client questionnaire
+- `Jaiden-Kinsey-Tattoos/` is a two-part discovery questionnaire for one client: unlinked, `noindex`,
+  and without the site nav/footer on purpose. It borrows `css/styles.css` and `images/` through `../`.
+- Questions, tap options, client name and delivery (`action`, a Formspree link) are in its `questions.js`.
+  Don't reorder questions once the client has started: saved answers are matched by position.
+- Answers live in the client's browser until they press Send. Never commit a client's answers (the repo is public).
 
 ## Do not break
 - **Formspree links.** The contact form's `action` in `contact.html` and `NEWSLETTER.action` in

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!--
+    PRIVATE CLIENT QUESTIONNAIRE. Not linked from the site, and noindex.
+    Questions, the client's name and the delivery setting live in questions.js.
+  -->
+  <script>
+    // Shared without the final slash? Add it, so the files below are found.
+    if (!/(\/|\.html)$/.test(location.pathname)) location.replace(location.pathname + '/' + location.search + location.hash);
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Getting to know you | Elevartemis</title>
+  <meta name="description" content="A relaxed questionnaire from Elevartemis. Answer at your own pace.">
+  <link rel="icon" href="../images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="questionnaire.css">
+</head>
+<body class="dq">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="dq-top">
+    <span class="dq-brand"><img src="../images/logo.png" alt="" width="34" height="40"><span>Elevartemis</span></span>
+    <span class="dq-saved" id="dqSaved" role="status"></span>
+    <button type="button" class="dq-link" id="dqHome" hidden>All chapters</button>
+    <button type="button" class="dq-link" id="dqReview" hidden>My answers</button>
+  </header>
+  <main id="main" tabindex="-1">
+    <noscript><p style="padding:24px">This page needs JavaScript. You can also email your answers to Elevartemis@gmail.com.</p></noscript>
+  </main>
+  <script src="questions.js"></script>
+  <script src="drawings.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
